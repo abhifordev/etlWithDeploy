@@ -1,0 +1,12 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;            /* base font */
+}
+
+body {
+  margin: 0;
+  background: #070b14;
+  color: #fff;
+}
+
+* { box-sizing: border-box; }

@@ -1,0 +1,30 @@
+# --- Python ---
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.Python
+**/*.sqlite3
+**/*.log
+
+# virtualenvs (root or inside backend)
+venv/
+**/venv/
+**/.venv/
+
+# dotenv files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# --- Node / Vite ---
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
